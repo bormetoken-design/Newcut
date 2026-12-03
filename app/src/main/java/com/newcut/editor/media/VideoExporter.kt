@@ -333,9 +333,10 @@ class VideoExporter(private val context: Context) {
                         )
                         mainHandler.postDelayed(this, 300L)
                     }
-                    Transformer.PROGRESS_STATE_WAITING_FOR_AVAILABLE -> {
+                    Transformer.PROGRESS_STATE_WAITING_FOR_AVAILABILITY -> {
                         mainHandler.postDelayed(this, 300L)
                     }
+                    Transformer.PROGRESS_STATE_UNAVAILABLE,
                     Transformer.PROGRESS_STATE_NOT_STARTED -> Unit
                 }
             }

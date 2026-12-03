@@ -85,6 +85,7 @@ import com.newcut.editor.core.model.SubtitleItem
 import com.newcut.editor.core.model.VideoClip
 import com.newcut.editor.mcp.McpServerUiState
 import com.newcut.editor.ui.components.MultiTrackTimeline
+import com.newcut.editor.ui.theme.NewcutColors
 import java.util.Locale
 
 @Composable
