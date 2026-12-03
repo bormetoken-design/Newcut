@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Newcut</string>
+    <string name="mcp_channel_name">Newcut MCP Server</string>
+    <string name="mcp_channel_desc">Local MCP server allowing external AI assistants to control Newcut timelines</string>
+</resources>
